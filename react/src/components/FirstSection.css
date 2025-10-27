@@ -1,0 +1,16 @@
+.first{
+    position: relative;
+    height:100vh;
+    width: 100vw;
+    background-image: url("../assets/orange.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Fraunces', serif;
+    text-align: center;
+    
+}
+

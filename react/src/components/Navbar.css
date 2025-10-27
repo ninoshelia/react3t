@@ -1,0 +1,47 @@
+.navbar{
+    display: flex;
+    color: white;
+    background-color: rgba(73, 188, 241);
+    justify-content: space-between;
+    align-items: center;
+    font-family: Barlow;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: -0.13px;
+    width: 1352;
+    height: 56;
+    top: 34px;
+    left: 40px;
+    opacity: 1;
+}
+
+.logo{
+    width: 170;
+    height: 33;
+    top: 12px;
+    opacity: 1;
+}
+
+.navlinks{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.contactBtn{
+    background: rgba(255, 255, 255, 1);
+    color: rgba(36, 48, 62, 1);
+    font-family: Fraunces 9pt Soft;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: -0.11px;
+    text-transform: uppercase;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+
+

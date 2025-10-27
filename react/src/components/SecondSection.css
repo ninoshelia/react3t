@@ -1,0 +1,45 @@
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.section.reverse{
+    flex-direction: row-reverse;
+}
+
+.section img{
+    width: 50%;
+    height: auto;
+}
+
+.section .text{
+    width: 50%;
+    font-family: Barlow;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: -0.13px;
+    color: rgba(128, 131, 151, 1);
+    
+}
+
+.section h2{
+    font-family: Fraunces 9pt Soft;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.29px;
+    color: rgba(36, 48, 62, 1);
+}
+
+.section a{
+    color: black;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+
+
+
